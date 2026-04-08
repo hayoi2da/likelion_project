@@ -1,0 +1,40 @@
+<!doctype html>
+<html class="" lang="ko">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <title>hayoi2da</title>
+</head>
+
+<body>
+
+<div class="profile">
+
+    <img src="profile.jpg"/>
+
+    <nav class="content">
+        <div class="name">정하영 <span class="babylion"> Baby Lion </span></div>
+        <div class="part">Frontend</div>
+        <div class="desc">아기사자 정하영 인사드립니다. 크앙~</div>
+    </nav>
+</div>
+
+<div class="mainboard">
+    <nav class="info">
+        <div class="nickname"><strong>Name ㅣ</strong> 정하영</div>
+        <div class="connect"><strong>Club ㅣ</strong> 멋쟁이 사자처럼</div>
+        <div class="connect"><strong>Part ㅣ</strong> Frontend</div>
+        <div class="about-me"><strong>Desc ㅣ</strong> 코딩의 'ㅋ'자도 모르는 컴퓨터공학과 2학년 아기사자 정하영입니다.</div>
+        <div class="connect"><strong>Tel ㅣ</strong> 010 4678 9028</div>
+        <div class="adress"><strong>Email ㅣ</strong> hayoi2da@gmail.com / 20251772@edu.hanbat.ac.kr</div>
+        <div>
+            <strong>Insta ㅣ</strong>
+            <a class="insta" href="https://www.instagram.com/hayoiiiiiiii/">@hayoiiiiiiii</a>
+        </div>
+        <div class="connect"><strong>My Interests ㅣ</strong> Frontend 개발 기초(HTML, CSS, JS)</div>
+        <div class="fighting"><strong>Goal ㅣ</strong> <span class="babylion">멋쟁이 사자</span>되기</div>
+    </nav>
+</div>
+</body>
+</html>
