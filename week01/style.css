@@ -1,0 +1,76 @@
+a, li {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    margin: 0;
+    padding : 0;
+    background-color: #eee;
+}
+
+.profile, .mainboard{
+    background-color: #fff;
+    margin: 1.5rem;
+    padding: 2rem;
+    border-radius: 15px;
+    display: inline-flex;
+
+    box-shadow:
+            8px 8px 16px #bebebe,
+            -8px -8px 16px #ffffff;
+}
+
+.profile, .mainboard{
+    transition: all 0.3s ease;
+}
+
+.profile:hover, .mainboard:hover{
+    transform: translateY(-8px);
+}
+
+.profile > img {
+    width:200px;
+    height:200px;
+    margin-right: 50px;
+}
+
+.profile .content, .mainboard .info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}
+
+.profile .content .name {
+    font-weight: bold;
+    font-size: 1.5rem;
+
+}
+
+.babylion {
+    padding: 0 5px;
+    color: #6c4d2a;
+    background-color: #fbf5ae;
+}
+
+.profile .content .part{
+    font-weight: 700;
+}
+
+.profile .content .desc{
+    font-style: italic;
+}
+
+.mainboard{
+    display: flex;
+}
+
+.mainboard .info{
+    gap:20px;
+
+}
+
+.mainboard .info .insta{
+    text-decoration: underline;
+}
